@@ -19,7 +19,7 @@ Image available only to students who enroll in Moodle. Please find the link on L
 
 ## Suggestion
 ***
-* Customize Number of CPUs/Amount of RAM according to your hardware. FreeRTOS is for uniprocessor still. However you might experience lags when running the VM on a very low spec device...
+* Customize Number of CPUs/Amount of RAM (4+ GB) according to your hardware. FreeRTOS is for uniprocessor still. However you might experience lags when running the VM on a very low spec device...
 * In the case of such a terrible performance, please install a naive Linux distribution and develop your FreeRTOS on top of it. Don't forget to backup before you really go to this option. You might experience some long days to fix some unknown problem.
 * Enabling 3D Acceleration in the display tab of the VirtualBox properties may/may not improve the frame rate. Try out both options if you are experiencing heavy lags or similar problems.
 
