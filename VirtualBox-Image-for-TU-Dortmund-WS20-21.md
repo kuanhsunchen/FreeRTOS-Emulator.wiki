@@ -9,7 +9,7 @@ Image available only to students who enroll in Moodle. Please find the link on L
 
 ## Importing
 ***
-* Please extract the archive which is about 2 GB big.
+* Please extract the archive which is about 3 GB big.
 * Double click the file with the extension ```.vbox```. VirtualBox should load up automatically.
   * If for some reason VirtualBox does not automatically open you will have to import it manually.
   * Do **NOT** use ```File->Import Appliance``` as the VM was not exported to OVF format as this does not compress as well
